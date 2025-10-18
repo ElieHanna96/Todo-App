@@ -17,6 +17,9 @@ function App() {
 
   const addTask = (task: Task) => setTasks((prev) => [...prev, task]);
 
+
+
+  
   const toggleComplete = (id: number) => {
     setTasks((prev) =>
       prev.map((t) => (t.id === id ? { ...t, completed: !t.completed } : t))
